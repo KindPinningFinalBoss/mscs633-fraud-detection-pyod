@@ -1,0 +1,10 @@
+# The dataset is ~144 MB, well past GitHub's 100 MB per-file limit, and it is
+# freely downloadable. See the README for where to get it.
+creditcard.csv
+*.csv
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store

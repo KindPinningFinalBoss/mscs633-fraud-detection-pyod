@@ -1,0 +1,14 @@
+# Manifest for Hands-On Assignment 4: Fraud Detection with PyOD AutoEncoder
+# MSCS-633-M50 Advance Artificial Intelligence - Samrat Kafle
+#
+# Install with:  pip install -r requirements.txt
+#
+# Verified on Windows 11 with Python 3.13.9. The exact versions this
+# experiment was run against are pinned in the comments on the right.
+
+pyod>=2.0.0            # 3.6.3   - AutoEncoder outlier detector
+torch>=2.0.0           # 2.12.0  - backend PyOD's AutoEncoder trains on
+numpy>=1.24            # 2.3.5
+pandas>=2.0            # 2.3.3   - CSV loading and the class-balance summary
+scikit-learn>=1.3      # 1.7.2   - train/test split, scaling, metrics
+matplotlib>=3.7        # 3.10.6  - ROC, precision-recall and error plots
