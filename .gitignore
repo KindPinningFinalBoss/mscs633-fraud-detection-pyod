@@ -8,3 +8,8 @@ __pycache__/
 .venv/
 venv/
 .DS_Store
+
+# Coursework artifacts, not part of the experiment
+build-final-docx.js
+*.docx
+screenshot*.png
